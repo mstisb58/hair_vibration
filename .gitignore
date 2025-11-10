@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# Data and Results
+data/
+results/
+
+# Models
+*.pt
+
+# OS / System
+.DS_Store
+Thumbs.db
+*Zone.Identifier
